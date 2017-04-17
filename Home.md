@@ -1,5 +1,7 @@
 Welcome to the JLife wiki!
 
+Currently the project has vague goals, help out by editing <Lets-talk-about-being-vague> page.
+
 Useful links:
 * http://cellumat3d.sourceforge.net/index.html -- 3d cellular automata
   * http://www.rennard.org/alife/english/acintrogb01.html -- introduction to artificial life
