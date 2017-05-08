@@ -1,5 +1,7 @@
 **World** is a 4d grid, each cell is called *block*. A *block* can be occupied by a *cell* (analogy to an alive cell) or be empty.
 
+A single cell can occupy more than one block, and each cell is confined to a *Parallelepiped* made up of blocks.
+
 ## Cells
 
 There are three typed of cells:
