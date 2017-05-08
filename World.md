@@ -1,4 +1,6 @@
-World is a 4d grid, each cell is called *block*. A *block* can be occupied by a *cell* (analogy to an alive cell) or be empty.
+**World** is a 4d grid, each cell is called *block*. A *block* can be occupied by a *cell* (analogy to an alive cell) or be empty.
+
+## Cells
 
 There are three typed of cells:
 * Static cell
@@ -11,11 +13,15 @@ All cells have the following properties:
 * Name (since all cells are inventory items)
 * A cell can be added and removed from a block
 
+## Static cell
+
 *Static cell* is a cell that never changes on its own.
 
 Examples of *Static cell*s include:
 * Decorations
 * Memory cells
+
+## Animated cell
 
 *Animated cell* is slightly more active than static cell.
 It is a cell that can change and whose change can easily be acquired for any future tick.
@@ -25,6 +31,8 @@ Examples of *Animated cell*s include:
 * Timers
 * Frequency generators
 * Network I/O
+
+## Dynamic cell
 
 *Dynamic cell* is the most active cell there is.
 This type of cell requires computation of each generation in order of acquiring any future generation.
