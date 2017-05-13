@@ -44,3 +44,7 @@ Examples of *Dynamic cell*s include:
 * Wireworld cells
 * Game of Life cells
 * Turmites
+
+## Daemons
+
+Can affect the world like *Dynamic cell*s, but don't have to have an assigned position. 
