@@ -25,3 +25,5 @@ Basically, a parallelepiped space with some new features.
 ## Other things that would be affected:
 * Cursor
   * Needs more complicated shape and position logic
+* **us.Environment**
+  * Would need to re-think polygon reduction algorithms
