@@ -5,7 +5,14 @@ Basically, a parallelepiped space with some new features.
 ### Objectives:
 * Assign each parallelepiped to a specific **WorldCell**
 * Make it possible to add arbitrary **CellParallelepiped** to the storage
+  * Combine **Parallelepiped**s with the same **StaticCell**s and **AnimatedCell**s together
 * Make it possible to remove (or cut out) arbitrary **Parallelepiped** from the storage
+  * Rebuild resulting **Parallelepiped**s effectively
 * Make it possible to iterate through and update all **DynamicCell**s
+  * Caching
 * Make it possible to record state changes to make it possible to incrementally redraw graphical primitives
-* Above should also account for **AnimatedCell**s. Maybe move updates of animated cells to **ui.Environment**?
+* * Above should also account for **AnimatedCell**s. Maybe move updates of animated cells to **ui.Environment**?
+* Structure merging and shape recomputation should happen in a separate thread
+
+### Implementation details:
+* Basically, *Map<Parallelepiped, WorldCell>*
