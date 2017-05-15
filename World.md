@@ -1,6 +1,4 @@
-**World** is a 3d grid, each cell is called *block*. A *block* can be occupied by a *cell* (analogy to an alive cell) or be empty.
-
-A single cell can occupy more than one block, and each cell is confined to a *Parallelepiped* made up of blocks.
+**World** is a set of *parallelepipeds*. Each *parallelepipeds* is assigned to a *cell* (analogy to an alive cell).
 
 ## Cells
 
