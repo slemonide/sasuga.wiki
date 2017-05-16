@@ -16,6 +16,7 @@ Basically, a parallelepiped space with some new features.
 
 ### Implementation details:
 * Basically, *Map<Parallelepiped, WorldCell>*
+  * Actually, doesn't even have to be a map. Can simply be a Set<CellParallelepiped>.
 * A separate map for **DynamicCell**s to make the thing a bit more efficient
 * Probably put **AnimatedCell**s and **StaticCell**s to the same map
 * Maybe also put all cells of different types into different maps to speed up shape recomputation
